@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+  }
+  
+  .filtros-container {
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+    text-align: center;
+  }
+  
+  .filtros-container h1 {
+    margin-bottom: 20px;
+    color: #1a73e8;
+  }
+  
+  .controles-filtro {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+  
+  .controles-filtro input,
+  .controles-filtro select {
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    background-color: #fff;
+    min-width: 220px;
+  }
+  
+  .controles-filtro input {
+    flex: 1;
+    max-width: 350px;
+  }
+  
+  #comidaContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto 40px auto;
+  }
+  
+  .tarjeta {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 18px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  }
+  
+  .tarjeta h2 {
+    margin: 0 0 6px 0;
+    font-size: 1.2rem;
+    color: #111;
+  }
+  
+  .tarjeta .provincia {
+    margin: 0 0 10px 0;
+    color: #666;
+    font-size: 0.9rem;
+  }
+  
+  .tarjeta .categoria {
+    display: inline-block;
+    background-color: #e8f0fe;
+    color: #1a73e8;
+    font-weight: 600;
+    font-size: 0.8rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+  }
+  
+  .tarjeta ul {
+    margin: 0;
+    padding-left: 18px;
+    color: #444;
+    font-size: 0.88rem;
+  }
+  
+  .tarjeta li {
+    margin-bottom: 3px;
+  }
+  
+  .addFood {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+  }
+  
+  .addFood h2 {
+    margin-top: 0;
+    font-size: 1.2rem;
+    text-align: center;
+  }
+  
+  #agregarComidaForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  #agregarComidaForm input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.95rem;
+  }
+  
+  #agregarComidaForm button {
+    padding: 10px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  #agregarComidaForm button:hover {
+    background-color: #1557b0;
+  }
+  
+  
+  
