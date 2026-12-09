@@ -3,41 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Comidas Argentinas</title> 
+    <title>Personajes de Futurama</title> 
     <link rel="stylesheet" href="style.css"> 
 </head>
 <body>
     <header class="filtros-container">
-        <h1>Comidas Típicas Argentinas</h1>
+        <h1>Personajes de Futurama</h1>
         <div class="controles-filtro">
-            <input type="text" id="busqueda" placeholder="Buscar por nombre, provincia o categoría...">
+            <input type="text" id="busqueda" placeholder="Buscar por nombre, especie o planeta...">
             
-            <select id="filtroCategoria">
-                <option value="">Todas las categorías</option>
+            <select id="filtroEspecie">
+                <option value="">Todas las especies</option>
             </select>
 
-            <select id="filtroProvincia">
-                <option value="">Todas las provincias</option>
+            <select id="filtroPlaneta">
+                <option value="">Todos los planetas</option>
             </select>
         </div>
     </header>
 
-    <main class="comida-container" id="comidaContainer">
+    <main class="personajes-container" id="personajesContainer">
     </main>    
 
-    <section class="addFood">
-      <h2>Agregar nueva comida</h2>
-      <form id="agregarComidaForm">
-        <input type="text" id="nombreComida" placeholder="Nombre de la comida" required>
-        <input type="text" id="categoriaComida" placeholder="Categoría" required>
-        <input type="text" id="provinciaComida" placeholder="Provincia" required>
-        <input type="text" id="ingredientesComida" placeholder="Ingredientes (separados por coma)" required>
-        <button type="submit">Agregar Comida</button>
+    <section class="addCharacter">
+      <h2>Agregar nuevo personaje</h2>
+      <form id="agregarPersonajeForm">
+        <input type="text" id="nombrePersonaje" placeholder="Nombre del personaje" required>
+        <input type="text" id="especiePersonaje" placeholder="Especie (ej: Human, Robot, Alien)" required>
+        <input type="text" id="planetaPersonaje" placeholder="Planeta de origen (ej: Earth, Mars)" required>
+        <input type="url" id="imagenPersonaje" placeholder="URL de la imagen (opcional)">
+        <input type="text" id="frasesPersonaje" placeholder="Frases célebres (separadas por coma)" required>
+        <button type="submit">Agregar Personaje</button>
       </form> 
     </section>
 
     <script type="module" src="./main.js"></script>
 </body>
 </html>
-
-
